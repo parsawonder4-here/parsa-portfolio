@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.title">پارسا میرحسینی | بازاریاب دیجیتال و تولیدکننده محتوا</title>
+<meta name="description" data-i18n="meta.desc" content="نمونه‌کار پارسا میرحسینی — بازاریاب دیجیتال، تولیدکننده محتوا و عکاس پرتره. ترکیبی از دانش فناوری اطلاعات و MBA بازاریابی.">
+<meta name="theme-color" content="#0D0E10">
+<meta property="og:title" content="Parsa Mirhosseini — Digital Marketer &amp; Content Creator">
+<meta property="og:description" content="Portfolio of Parsa Mirhosseini — Digital Marketing, Content Creation &amp; Portrait Photography.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%230D0E10%22 stroke=%22%23C9A063%22 stroke-width=%224%22/><circle cx=%2250%22 cy=%2250%22 r=%2214%22 fill=%22%23C9A063%22/></svg>">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <svg class="loader__iris" viewBox="0 0 200 200" width="120" height="120">
+    <g class="iris-blades">
+      <path class="blade" d="M100,100 L100,10 A90,90 0 0,1 177,55 Z"></path>
+      <path class="blade" d="M100,100 L177,55 A90,90 0 0,1 177,145 Z"></path>
+      <path class="blade" d="M100,100 L177,145 A90,90 0 0,1 100,190 Z"></path>
+      <path class="blade" d="M100,100 L100,190 A90,90 0 0,1 23,145 Z"></path>
+      <path class="blade" d="M100,100 L23,145 A90,90 0 0,1 23,55 Z"></path>
+      <path class="blade" d="M100,100 L23,55 A90,90 0 0,1 100,10 Z"></path>
+    </g>
+    <circle class="loader__ring" cx="100" cy="100" r="94" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+  </svg>
+  <span class="loader__label" data-i18n="loader.label">در حال باز شدن دیافراگم</span>
+</div>
+
+<!-- ===================== GRAIN OVERLAY ===================== -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#hero" class="nav__mark" data-i18n-aria="nav.home">
+      <span class="nav__mark-ring"></span>
+      <span class="nav__mark-text">PM</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about" data-i18n="nav.about">درباره من</a>
+      <a href="#education" data-i18n="nav.education">تحصیلات</a>
+      <a href="#skills" data-i18n="nav.skills">مهارت‌ها</a>
+      <a href="#projects" data-i18n="nav.projects">پروژه‌ها</a>
+      <a href="#interests" data-i18n="nav.interests">علایق</a>
+      <a href="#contact" data-i18n="nav.contact">تماس</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+        <span class="lang-toggle__option is-active" data-lang="fa">FA</span>
+        <span class="lang-toggle__sep">/</span>
+        <span class="lang-toggle__option" data-lang="en">EN</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+      </button>
+      <button class="nav__burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav aria-label="Mobile Primary">
+    <a href="#about" data-i18n="nav.about">درباره من</a>
+    <a href="#education" data-i18n="nav.education">تحصیلات</a>
+    <a href="#skills" data-i18n="nav.skills">مهارت‌ها</a>
+    <a href="#projects" data-i18n="nav.projects">پروژه‌ها</a>
+    <a href="#interests" data-i18n="nav.interests">علایق</a>
+    <a href="#contact" data-i18n="nav.contact">تماس</a>
+  </nav>
+</div>
+
+<main>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__aperture">
+        <svg viewBox="0 0 400 400" width="100%" height="100%">
+          <g class="hero-blades">
+            <path class="hblade" d="M200,200 L200,20 A180,180 0 0,1 356,110 Z"></path>
+            <path class="hblade" d="M200,200 L356,110 A180,180 0 0,1 356,290 Z"></path>
+            <path class="hblade" d="M200,200 L356,290 A180,180 0 0,1 200,380 Z"></path>
+            <path class="hblade" d="M200,200 L200,380 A180,180 0 0,1 44,290 Z"></path>
+            <path class="hblade" d="M200,200 L44,290 A180,180 0 0,1 44,110 Z"></path>
+            <path class="hblade" d="M200,200 L44,110 A180,180 0 0,1 200,20 Z"></path>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero__content container">
+      <p class="hero__eyebrow reveal" data-i18n="hero.eyebrow">پرتره &middot; محتوا &middot; برند</p>
+      <h1 class="hero__title reveal">
+        <span data-i18n="hero.titleLine1">من صحنه را</span><br>
+        <span class="hero__title-accent" data-i18n="hero.titleLine2">به کادر می‌کشم.</span>
+      </h1>
+      <p class="hero__subtitle reveal" data-i18n="hero.subtitle">
+        پارسا میرحسینی — دانشجوی MBA بازاریابی با پیشینه فناوری اطلاعات. علاقه‌مند به دیجیتال مارکتینگ، تولید محتوا و برندینگ؛ با نگاهی که از پشت لنز دوربین شکل گرفته.
+      </p>
+      <div class="hero__cta reveal">
+        <a href="#projects" class="btn btn--primary">
+          <span data-i18n="hero.ctaPrimary">دیدن نمونه‌کارها</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#contact" class="btn btn--ghost" data-i18n="hero.ctaSecondary">شروع گفت‌وگو</a>
+      </div>
+
+      <div class="hero__meta reveal">
+        <div class="hero__meta-item">
+          <span class="hero__meta-label" data-i18n="hero.location">اصفهان، ایران</span>
+        </div>
+        <span class="hero__meta-dot"></span>
+        <div class="hero__meta-item">
+          <span class="status-dot"></span>
+          <span class="hero__meta-label" data-i18n="hero.status">آماده همکاری</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" data-i18n-aria="hero.scrollDown">
+      <span class="hero__scroll-line"></span>
+      <span data-i18n="hero.scroll">اسکرول</span>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section about" id="about">
+    <div class="container about__grid">
+      <div class="about__frame reveal">
+        <div class="frame-card">
+          <div class="frame-card__corners">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="frame-card__inner">
+            <div class="frame-card__initials">PM</div>
+          </div>
+          <div class="frame-card__exif">
+            <span>ISFAHAN</span><span>MBA · IT</span><span>2026</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__copy">
+        <p class="section-eyebrow reveal" data-i18n="about.eyebrow">درباره من</p>
+        <h2 class="section-title reveal" data-i18n="about.title">دیدی تحلیلی، دستانی خلاق.</h2>
+        <p class="about__text reveal" data-i18n="about.p1">
+          دانشجوی کارشناسی ارشد MBA با گرایش بازاریابی و فارغ‌التحصیل فناوری اطلاعات هستم. به دیجیتال مارکتینگ، تولید محتوای خلاق، برندینگ و رفتار مصرف‌کننده علاقه‌مندم و پیوسته در حال توسعه‌ی مهارت‌های تخصصی خودم در این حوزه‌ها هستم.
+        </p>
+        <p class="about__text reveal" data-i18n="about.p2">
+          با ترکیب دانش فنی، نگاه تحلیلی و علاقه به تولید محتوای بصری، یادگیری سریع، حل مسئله و کار با ابزارهای هوش مصنوعی از نقاط قوت من هستند. هدفم آغاز فعالیت حرفه‌ای در یک تیم خلاق است؛ جایی که بتوانم در تولید محتوا، مدیریت شبکه‌های اجتماعی و توسعه‌ی برند نقشی مؤثر ایفا کنم.
+        </p>
+
+        <div class="about__stats reveal">
+          <div class="about__stat">
+            <span class="about__stat-num">2</span>
+            <span class="about__stat-label" data-i18n="about.stat1">مدرک تحصیلی</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num">4+</span>
+            <span class="about__stat-label" data-i18n="about.stat2">حوزه مهارتی</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num">AI</span>
+            <span class="about__stat-label" data-i18n="about.stat3">در گردش‌کار روزانه</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section class="section education" id="education">
+    <div class="container">
+      <p class="section-eyebrow reveal" data-i18n="education.eyebrow">مسیر تحصیلی</p>
+      <h2 class="section-title reveal" data-i18n="education.title">پایه‌ای فنی، نگاهی بازاریابی.</h2>
+
+      <div class="timeline">
+        <div class="timeline__line" aria-hidden="true"></div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__node"></div>
+          <div class="timeline__card">
+            <span class="timeline__tag" data-i18n="education.item2.tag">در حال تحصیل</span>
+            <h3 data-i18n="education.item2.title">کارشناسی ارشد مدیریت کسب‌وکار (MBA)</h3>
+            <p class="timeline__major" data-i18n="education.item2.major">گرایش بازاریابی</p>
+            <p class="timeline__desc" data-i18n="education.item2.desc">تمرکز بر استراتژی برند، رفتار مصرف‌کننده و بازاریابی محتوامحور در کنار پروژه‌های عملی دیجیتال.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__node"></div>
+          <div class="timeline__card">
+            <span class="timeline__tag timeline__tag--done" data-i18n="education.item1.tag">فارغ‌التحصیل</span>
+            <h3 data-i18n="education.item1.title">کارشناسی فناوری اطلاعات (IT)</h3>
+            <p class="timeline__major" data-i18n="education.item1.major">علوم کامپیوتر و فناوری اطلاعات</p>
+            <p class="timeline__desc" data-i18n="education.item1.desc">پایه‌ی فنی و تحلیلی که امروز در طراحی، توسعه‌ی وب و استفاده از ابزارهای هوش مصنوعی به کارم می‌آید.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <p class="section-eyebrow reveal" data-i18n="skills.eyebrow">مهارت‌ها</p>
+      <h2 class="section-title reveal" data-i18n="skills.title">نورسنجی مهارت‌ها.</h2>
+      <p class="section-lead reveal" data-i18n="skills.lead">مثل تنظیم نوردهی در عکاسی، هر مهارت را آگاهانه تمرین کرده‌ام — برخی در نور کامل، برخی هنوز در حال باز شدن دیافراگم.</p>
+
+      <div class="skills__grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-card__head">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+            <h3 data-i18n="skills.cat1.title">دیجیتال مارکتینگ</h3>
+          </div>
+          <ul class="meter-list">
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat1.i1">اصول دیجیتال مارکتینگ</span><span class="meter__bar"><span class="meter__fill" style="--v:78%"></span></span></li>
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat1.i2">بازاریابی محتوایی</span><span class="meter__bar"><span class="meter__fill" style="--v:82%"></span></span></li>
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat1.i3">برندینگ و هویت برند</span><span class="meter__bar"><span class="meter__fill" style="--v:75%"></span></span></li>
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat1.i4">رفتار مصرف‌کننده</span><span class="meter__bar"><span class="meter__fill" style="--v:70%"></span></span></li>
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat1.i5">ایده‌پردازی شبکه‌های اجتماعی</span><span class="meter__bar"><span class="meter__fill" style="--v:80%"></span></span></li>
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat1.i6">هوش مصنوعی در بازاریابی</span><span class="meter__bar"><span class="meter__fill" style="--v:85%"></span></span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card__head">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="1.5"/><path d="M8 20h8M12 18v2"/></svg>
+            <h3 data-i18n="skills.cat2.title">ابزارها و فناوری</h3>
+          </div>
+          <div class="chip-grid">
+            <span class="chip">ChatGPT</span>
+            <span class="chip">Google Gemini</span>
+            <span class="chip">Microsoft Office</span>
+            <span class="chip">Adobe Lightroom</span>
+            <span class="chip">Python</span>
+            <span class="chip" data-i18n="skills.cat2.c">مبانی C</span>
+            <span class="chip">ICDL</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card__head">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="8.5" r=".6" fill="currentColor"/></svg>
+            <h3 data-i18n="skills.cat3.title">تولید محتوای بصری</h3>
+          </div>
+          <ul class="meter-list">
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat3.i1">عکاسی پرتره با DSLR</span><span class="meter__bar"><span class="meter__fill" style="--v:88%"></span></span></li>
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat3.i2">نورپردازی و ترکیب‌بندی</span><span class="meter__bar"><span class="meter__fill" style="--v:80%"></span></span></li>
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat3.i3">ویرایش تصویر با Lightroom</span><span class="meter__bar"><span class="meter__fill" style="--v:85%"></span></span></li>
+            <li class="meter"><span class="meter__label" data-i18n="skills.cat3.i4">درک زیبایی‌شناسی بصری</span><span class="meter__bar"><span class="meter__fill" style="--v:83%"></span></span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card__head">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9"/></svg>
+            <h3 data-i18n="skills.cat4.title">مهارت‌های فردی</h3>
+          </div>
+          <div class="chip-grid">
+            <span class="chip" data-i18n="skills.cat4.c1">یادگیری سریع</span>
+            <span class="chip" data-i18n="skills.cat4.c2">تفکر تحلیلی</span>
+            <span class="chip" data-i18n="skills.cat4.c3">خلاقیت و ایده‌پردازی</span>
+            <span class="chip" data-i18n="skills.cat4.c4">حل مسئله</span>
+            <span class="chip" data-i18n="skills.cat4.c5">مسئولیت‌پذیری</span>
+            <span class="chip" data-i18n="skills.cat4.c6">کار تیمی</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <p class="section-eyebrow reveal" data-i18n="projects.eyebrow">نمونه‌کارها</p>
+      <h2 class="section-title reveal" data-i18n="projects.title">پروژه‌های شخصی.</h2>
+      <p class="section-lead reveal" data-i18n="projects.lead">دو پروژه که نگاه من به محتوا و طراحی را نشان می‌دهند: یکی پشت دوربین، دیگری پشت کد.</p>
+
+      <div class="projects__grid">
+
+        <article class="project-card reveal">
+          <div class="project-card__media">
+            <div class="project-card__corners"><span></span><span></span><span></span><span></span></div>
+            <svg class="project-card__glyph" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M8 6l1.5-2.5h5L16 6"/><circle cx="12" cy="12.5" r="4"/></svg>
+            <span class="project-card__frame-label">01 / 24</span>
+          </div>
+          <div class="project-card__body">
+            <h3 data-i18n="projects.p1.title">عکاسی پرتره</h3>
+            <p data-i18n="projects.p1.desc">مجموعه‌ای از پروژه‌های شخصی عکاسی پرتره؛ از هدایت سوژه در انتخاب ژست و کادربندی تا ویرایش نهایی در Lightroom، با تمرکز بر خلق محتوای بصری باکیفیت.</p>
+            <ul class="project-card__tags">
+              <li data-i18n="projects.p1.t1">نورپردازی</li>
+              <li data-i18n="projects.p1.t2">ترکیب‌بندی</li>
+              <li>Lightroom</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__media">
+            <div class="project-card__corners"><span></span><span></span><span></span><span></span></div>
+            <svg class="project-card__glyph" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8.5h18"/><circle cx="6" cy="6.3" r=".5" fill="currentColor" stroke="none"/><circle cx="8" cy="6.3" r=".5" fill="currentColor" stroke="none"/></svg>
+            <span class="project-card__frame-label">02 / 24</span>
+          </div>
+          <div class="project-card__body">
+            <h3 data-i18n="projects.p2.title">وب‌سایت نمونه‌کار شخصی</h3>
+            <p data-i18n="projects.p2.desc">طراحی و توسعه‌ی همین وب‌سایت برای معرفی حرفه‌ای؛ ساختاری مدرن، رابط کاربری ساده و استفاده از ابزارهای هوش مصنوعی در تمام مراحل طراحی و توسعه.</p>
+            <ul class="project-card__tags">
+              <li>HTML/CSS/JS</li>
+              <li data-i18n="projects.p2.t1">دو زبانه</li>
+              <li data-i18n="projects.p2.t2">طراحی UI/UX</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INTERESTS ===================== -->
+  <section class="section interests" id="interests">
+    <div class="container">
+      <p class="section-eyebrow reveal" data-i18n="interests.eyebrow">حوزه‌های مورد علاقه</p>
+      <h2 class="section-title reveal" data-i18n="interests.title">جایی که کنجکاوی من متمرکز است.</h2>
+
+      <div class="interests__cloud reveal">
+        <span class="tag-pill" data-i18n="interests.i1">دیجیتال مارکتینگ</span>
+        <span class="tag-pill" data-i18n="interests.i2">تولید محتوا</span>
+        <span class="tag-pill" data-i18n="interests.i3">برندینگ</span>
+        <span class="tag-pill" data-i18n="interests.i4">بازاریابی شبکه‌های اجتماعی</span>
+        <span class="tag-pill" data-i18n="interests.i5">استراتژی محتوا</span>
+        <span class="tag-pill" data-i18n="interests.i6">رفتار مصرف‌کننده</span>
+        <span class="tag-pill" data-i18n="interests.i7">روان‌شناسی تبلیغات</span>
+        <span class="tag-pill" data-i18n="interests.i8">بازاریابی ویروسی</span>
+        <span class="tag-pill" data-i18n="interests.i9">هوش مصنوعی در بازاریابی</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section contact" id="contact">
+    <div class="container contact__inner">
+      <p class="section-eyebrow reveal" data-i18n="contact.eyebrow">تماس</p>
+      <h2 class="contact__title reveal" data-i18n="contact.title">بیایید یک ایده‌ی خوب را شروع کنیم.</h2>
+      <p class="section-lead reveal" data-i18n="contact.lead">برای همکاری، فرصت شغلی یا حتی یک گفت‌وگوی کوتاه درباره‌ی برندسازی و محتوا، خوشحال می‌شوم از من بشنوید.</p>
+
+      <div class="contact__grid reveal">
+        <a class="contact-card" href="mailto:parsawonder4@gmail.com">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <div>
+            <span class="contact-card__label" data-i18n="contact.emailLabel">ایمیل</span>
+            <span class="contact-card__value">parsawonder4@gmail.com</span>
+          </div>
+        </a>
+        <a class="contact-card" href="tel:+989134324238">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h4l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v4a2 2 0 0 1-2 2C9.6 22 2 14.4 2 6a2 2 0 0 1 2-2z"/></svg>
+          <div>
+            <span class="contact-card__label" data-i18n="contact.phoneLabel">تلفن</span>
+            <span class="contact-card__value" dir="ltr">+98 913 432 4238</span>
+          </div>
+        </a>
+        <div class="contact-card contact-card--static">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.6 7-12a7 7 0 1 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <div>
+            <span class="contact-card__label" data-i18n="contact.locationLabel">موقعیت</span>
+            <span class="contact-card__value" data-i18n="contact.locationValue">اصفهان، توحید</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="mailto:parsawonder4@gmail.com" class="btn btn--primary btn--large reveal">
+        <span data-i18n="contact.cta">ارسال ایمیل</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span data-i18n="footer.text">© 2026 پارسا میرحسینی — طراحی و توسعه با دقت.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
